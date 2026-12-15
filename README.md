@@ -8,13 +8,13 @@
 
 **Official website of TMS (Technical & Maintenance Service), air-conditioning sales, installation and maintenance across Egypt since 2011.**
 
-[![Website](https://img.shields.io/badge/live-tms--eg.me-1b2a5a?style=flat-square)](https://tms-eg.me)
+[![Website](https://img.shields.io/badge/live-tms--eg.me-1b2a5a?style=flat-square)](https://tms-services-eg.com)
 [![Hosted on Cloudflare Workers](https://img.shields.io/badge/hosted%20on-Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-[**Visit the site →**](https://tms-eg.me)
+[**Visit the site →**](https://tms-services-eg.com)
 
 </div>
 
@@ -102,7 +102,7 @@ Then open <http://localhost:8000> (or the port `serve` prints).
 
 ## Deployment
 
-The site is served by **Cloudflare Workers** at [tms-eg.me](https://tms-eg.me). Changes merged into `main` are what goes live.
+The site is served by **Cloudflare Workers** at [tms-services-eg.com](https://tms-eg.me). Changes merged into `main` are what goes live.
 
 Recommended workflow:
 
@@ -112,7 +112,7 @@ Recommended workflow:
 
 ## Contact
 
-- 🌍 Website: [tms-eg.me](https://tms-eg.me)
+- 🌍 Website: [tms-eg.me](https://tms-services-eg.com)
 - 📘 Facebook: [technichalandmaintenanceservice](https://www.facebook.com/technichalandmaintenanceservice)
 - 📸 Instagram: [@tms_services_eg](https://www.instagram.com/tms_services_eg/)
 
