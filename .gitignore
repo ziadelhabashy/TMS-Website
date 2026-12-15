@@ -1,1 +1,20 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and tools
+.vscode/
+.idea/
+*.swp
 .claude/
+
+# Local servers and tooling
+node_modules/
+.wrangler/
+.dev.vars
+.env
+.env.*
+
+# Logs
+*.log
