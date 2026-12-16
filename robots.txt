@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tms-eg.me/sitemap.xml
+Sitemap: https://tms-services-eg.com/sitemap.xml
