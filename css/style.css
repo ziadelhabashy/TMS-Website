@@ -376,7 +376,7 @@ section { padding-block: 72px; }
   border-block-end: 1px solid rgba(255,255,255,0.1);
 }
 .footer-brand { display: flex; align-items: center; gap: 10px; margin-block-end: 14px; }
-.footer-brand img { height: 40px; }
+.footer-brand img { width: 300px; max-width: 100%; height: auto; }
 .footer-brand strong { color: var(--white); font-size: 1.1rem; }
 .site-footer h4 { color: var(--white); font-size: 1rem; margin-block-end: 16px; }
 .site-footer ul li { margin-block-end: 10px; }
