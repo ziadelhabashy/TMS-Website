@@ -128,7 +128,8 @@ section { padding-block: 72px; }
   font-weight: 800;
   color: var(--navy);
 }
-.brand-logo { height: 68px; width: auto; }
+.brand-logo { height: 60px; width: auto; display: block; }
+@media (max-width: 700px) { .brand-logo { height: 52px; } }
 
 .main-nav {
   display: flex;
