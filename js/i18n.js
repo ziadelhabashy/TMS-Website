@@ -7,6 +7,7 @@
     ar: {
       "nav.home": "الرئيسية",
       "nav.about": "من نحن",
+      "nav.calculator": "احسب قدرة التكييف",
       "nav.contact": "تواصل معنا",
       "brand.name": "TMS",
       "brand.sub": "الخدمات الفنية والصيانة",
@@ -36,6 +37,29 @@
       "service.transportation.desc": "أسطول نقل مخصص لنقل الوحدات والمعدات والسلالم إلى موقع العمل مهما كان",
       "service.callcenter.title": "خدمة العملاء",
       "service.callcenter.desc": "فريق متكامل يستقبل الاتصالات ويوجهها للقسم المختص، من 8 صباحًا حتى 5 مساءً",
+
+      "calc.eyebrow": "احسب قدرة التكييف",
+      "calc.title": "محتاج تكييف كام حصان؟",
+      "calc.subtitle": "اكتب طول وعرض الأوضة، وهنقولك القدرة المناسبة ليها",
+      "calc.length": "طول الأوضة (متر)",
+      "calc.width": "عرض الأوضة (متر)",
+      "calc.topFloor": "الأوضة في الدور الأخير",
+      "calc.glass": "الأوضة خلفيتها إزاز",
+      "calc.label": "القدرة المناسبة",
+      "calc.empty": "اكتب الطول والعرض",
+      "calc.one": "{hp} حصان",
+      "calc.two": "تكييفين، كل واحد {hp}\u00a0حصان",
+      "calc.large": "محتاجة معاينة",
+      "calc.area": "مساحة الأوضة {area} متر مربع",
+      "calc.largeDetail": "المساحة {area} متر مربع. كلمنا نحدد لك عدد التكييفات وقدرتها.",
+      "calc.invalid": "راجع الأرقام",
+      "calc.invalidDetail": "اكتب الطول والعرض بالمتر، مثلاً 4.5",
+      "calc.whatsapp": "اسألنا على واتساب",
+      "calc.message": "السلام عليكم، عندي أوضة {area} متر مربع{extras}. حسبت القدرة على الموقع وطلعت: {result}. عايز أعرف الأنواع والأسعار.",
+      "calc.messageLarge": "السلام عليكم، عندي مكان {area} متر مربع{extras}، وعايز أعرف محتاج كام تكييف وبقدرة كام.",
+      "calc.msgTop": "، دور أخير",
+      "calc.msgGlass": "، خلفيتها إزاز",
+      "calc.note": "الحساب تقريبي للأوض العادية. القدرة النهائية بيحددها الفني بعد المعاينة.",
 
       "home.brandsEyebrow": "علامات تجارية موثوقة",
       "home.brandsTitle": "نتعامل مع أفضل الماركات العالمية والمحلية",
@@ -175,6 +199,7 @@
     en: {
       "nav.home": "Home",
       "nav.about": "About Us",
+      "nav.calculator": "AC Calculator",
       "nav.contact": "Contact Us",
       "brand.name": "TMS",
       "brand.sub": "Technical & Maintenance Service",
@@ -204,6 +229,29 @@
       "service.transportation.desc": "A dedicated fleet moving units, equipment, scaffolds & ladders to every job site",
       "service.callcenter.title": "Call Center",
       "service.callcenter.desc": "An integrated team routing calls to the right department, 8 AM – 5 PM",
+
+      "calc.eyebrow": "AC Capacity Calculator",
+      "calc.title": "What Size AC Do You Need?",
+      "calc.subtitle": "Enter your room's length and width to see the right capacity",
+      "calc.length": "Room length (m)",
+      "calc.width": "Room width (m)",
+      "calc.topFloor": "The room is on the top floor",
+      "calc.glass": "The room has a glass wall",
+      "calc.label": "Recommended capacity",
+      "calc.empty": "Enter length and width",
+      "calc.one": "{hp} HP",
+      "calc.two": "2 units, {hp} HP each",
+      "calc.large": "Site visit needed",
+      "calc.area": "Room area: {area} m²",
+      "calc.largeDetail": "The area is {area} m². Contact us to work out how many units you need.",
+      "calc.invalid": "Check the numbers",
+      "calc.invalidDetail": "Enter length and width in metres, for example 4.5",
+      "calc.whatsapp": "Ask us on WhatsApp",
+      "calc.message": "Hello, my room is {area} m²{extras}. The calculator on your website suggested: {result}. I would like to know the available models and prices.",
+      "calc.messageLarge": "Hello, I have a {area} m² space{extras}. How many AC units do I need, and what capacity?",
+      "calc.msgTop": ", top floor",
+      "calc.msgGlass": ", with a glass wall",
+      "calc.note": "This is an estimate for ordinary rooms. The technician confirms the final capacity after a visit.",
 
       "home.brandsEyebrow": "Authorized Brands",
       "home.brandsTitle": "We work with the world's leading brands",
@@ -394,6 +442,8 @@
       var src = lang === "ar" ? img.getAttribute("data-logo-ar") : img.getAttribute("data-logo-en");
       if (src) img.setAttribute("src", src);
     });
+
+    document.dispatchEvent(new Event("tms:langchange"));
   }
 
   function initLang() {

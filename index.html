@@ -64,6 +64,7 @@
       <ul>
         <li><a href="index.html" aria-current="page" data-i18n="nav.home">الرئيسية</a></li>
         <li><a href="about.html" data-i18n="nav.about">من نحن</a></li>
+        <li><a href="index.html#ac-calculator" data-i18n="nav.calculator">احسب قدرة التكييف</a></li>
         <li><a href="contact.html" data-i18n="nav.contact">تواصل معنا</a></li>
       </ul>
       <div class="nav-actions">
@@ -144,6 +145,51 @@
 
   <div class="divider"><img src="assets/logo/TMS-icon-blue.svg" alt=""></div>
 
+  <!-- AC CAPACITY CALCULATOR -->
+  <section id="ac-calculator">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="calc.eyebrow">احسب قدرة التكييف</span>
+        <h2 data-i18n="calc.title">محتاج تكييف كام حصان؟</h2>
+        <p data-i18n="calc.subtitle">اكتب طول وعرض الأوضة، وهنقولك القدرة المناسبة ليها</p>
+      </div>
+      <div class="calc" id="calc">
+        <div class="calc-form">
+          <div class="calc-dims">
+            <div class="form-group">
+              <label for="calc-length" data-i18n="calc.length">طول الأوضة (متر)</label>
+              <input type="text" id="calc-length" inputmode="decimal" autocomplete="off" maxlength="6" placeholder="5">
+            </div>
+            <div class="form-group">
+              <label for="calc-width" data-i18n="calc.width">عرض الأوضة (متر)</label>
+              <input type="text" id="calc-width" inputmode="decimal" autocomplete="off" maxlength="6" placeholder="4">
+            </div>
+          </div>
+          <label class="calc-check">
+            <input type="checkbox" id="calc-top">
+            <span data-i18n="calc.topFloor">الأوضة في الدور الأخير</span>
+          </label>
+          <label class="calc-check">
+            <input type="checkbox" id="calc-glass">
+            <span data-i18n="calc.glass">الأوضة خلفيتها إزاز</span>
+          </label>
+        </div>
+        <div class="calc-result">
+          <div aria-live="polite" aria-atomic="true">
+            <p class="calc-label" id="calc-label" data-i18n="calc.label">القدرة المناسبة</p>
+            <p class="calc-value" id="calc-value" data-i18n="calc.empty">اكتب الطول والعرض</p>
+            <p class="calc-detail" id="calc-detail"></p>
+          </div>
+          <ul class="calc-scale" id="calc-scale" aria-hidden="true">
+            <li data-hp="1.5">1.5</li><li data-hp="2.25">2.25</li><li data-hp="3">3</li><li data-hp="4">4</li><li data-hp="5">5</li>
+          </ul>
+          <a class="btn btn-navy" id="calc-whatsapp" href="https://wa.me/201211222290" target="_blank" rel="noopener" data-i18n="calc.whatsapp">اسألنا على واتساب</a>
+        </div>
+      </div>
+      <p class="calc-note" data-i18n="calc.note">الحساب تقريبي للأوض العادية. القدرة النهائية بيحددها الفني بعد المعاينة.</p>
+    </div>
+  </section>
+
   <!-- AUTHORIZED BRANDS -->
   <section class="bg-off">
     <div class="container">
@@ -219,6 +265,7 @@
         <ul>
           <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
           <li><a href="about.html" data-i18n="nav.about">من نحن</a></li>
+          <li><a href="index.html#ac-calculator" data-i18n="nav.calculator">احسب قدرة التكييف</a></li>
           <li><a href="contact.html" data-i18n="nav.contact">تواصل معنا</a></li>
         </ul>
       </div>
@@ -256,5 +303,6 @@
 
 <script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
+<script src="js/calculator.js"></script>
 </body>
 </html>

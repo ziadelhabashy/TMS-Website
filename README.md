@@ -38,7 +38,7 @@ This repository holds the company's marketing website: a fast, dependency-free s
 
 | Page | File | Content |
 | --- | --- | --- |
-| Home | [`index.html`](index.html) | Hero, key stats, the four service departments, brands |
+| Home | [`index.html`](index.html) | Hero, key stats, the four service departments, AC capacity calculator, brands |
 | About | [`about.html`](about.html) | Company profile, services, departments, workforce, partners and clients |
 | Contact | [`contact.html`](contact.html) | Contact details, map and enquiry form |
 
@@ -63,6 +63,7 @@ This repository holds the company's marketing website: a fast, dependency-free s
 │   └── style.css       # All site styles (RTL and LTR)
 ├── js/
 │   ├── i18n.js         # Arabic/English dictionary and language switcher
+│   ├── calculator.js   # AC capacity calculator (home page)
 │   └── main.js         # Mobile nav, footer year, contact form submission
 ├── assets/
 │   ├── logo/           # Logo set and favicon (SVG)
@@ -96,6 +97,7 @@ Then open <http://localhost:8000> (or the port `serve` prints).
 ## Editing content
 
 - **Text** lives in [`js/i18n.js`](js/i18n.js). Each string has a key (for example `home.heroTitle`) with an `ar` and an `en` value. Elements in the HTML point at a key with `data-i18n`, so update both languages together.
+- **AC calculator** numbers (BTU per m², capacity limits, top floor and glass wall allowances) are at the top of [`js/calculator.js`](js/calculator.js).
 - **Logos** are in [`assets/logo/`](assets/logo). The header logo is set through `data-logo-en` / `data-logo-ar` and swapped by `i18n.js`; the favicon is `assets/logo/favicon.svg`.
 - **Styles** are all in [`css/style.css`](css/style.css). Colours and spacing are CSS custom properties at the top of the file.
 - **New pages** need the same `<head>` (meta, fonts, language bootstrap script), an entry in `sitemap.xml`, and their strings added to `i18n.js`.
