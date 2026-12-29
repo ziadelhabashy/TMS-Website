@@ -97,6 +97,7 @@ Then open <http://localhost:8000> (or the port `serve` prints).
 ## Editing content
 
 - **Text** lives in [`js/i18n.js`](js/i18n.js). Each string has a key (for example `home.heroTitle`) with an `ar` and an `en` value. Elements in the HTML point at a key with `data-i18n`, so update both languages together.
+- **Language links**: add `?lang=ar` or `?lang=en` before any `#` to open a page in that language, for example `https://tms-services-eg.com/?lang=ar#ac-calculator`.
 - **AC calculator** numbers (BTU per m², capacity limits, top floor, glass wall and sun allowances) are at the top of [`js/calculator.js`](js/calculator.js).
 - **Logos** are in [`assets/logo/`](assets/logo). The header logo is set through `data-logo-en` / `data-logo-ar` and swapped by `i18n.js`; the favicon is `assets/logo/favicon.svg`.
 - **Styles** are all in [`css/style.css`](css/style.css). Colours and spacing are CSS custom properties at the top of the file.

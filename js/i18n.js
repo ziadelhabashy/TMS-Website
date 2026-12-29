@@ -406,6 +406,9 @@
 
   function setLang(lang) {
     try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
+    /* Drop ?lang= from the address, so a reload keeps the visitor's choice. */
+    var search = location.search.replace(/([?&])lang=(ar|en)(&|$)/, function (m, start, value, end) { return end ? start : ""; });
+    if (search !== location.search) history.replaceState(null, "", location.pathname + search + location.hash);
     applyLang(lang);
   }
 
