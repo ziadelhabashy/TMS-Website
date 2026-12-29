@@ -5,6 +5,7 @@
   var BTU_PER_SQM = 1000;
   var TOP_FLOOR_EXTRA = 0.2;
   var GLASS_EXTRA = 0.2;
+  var SUN_EXTRA = 0.15;
   /* Largest cooling load each capacity covers, smallest first. */
   var CAPACITIES = [
     { hp: 1.5, maxBtu: 12000 },
@@ -22,6 +23,7 @@
   var widthEl = document.getElementById("calc-width");
   var topEl = document.getElementById("calc-top");
   var glassEl = document.getElementById("calc-glass");
+  var sunEl = document.getElementById("calc-sun");
   var valueEl = document.getElementById("calc-value");
   var detailEl = document.getElementById("calc-detail");
   var whatsappEl = document.getElementById("calc-whatsapp");
@@ -73,11 +75,13 @@
     }
 
     var area = length * width;
-    var factor = 1 + (topEl.checked ? TOP_FLOOR_EXTRA : 0) + (glassEl.checked ? GLASS_EXTRA : 0);
+    var factor = 1 + (topEl.checked ? TOP_FLOOR_EXTRA : 0) + (glassEl.checked ? GLASS_EXTRA : 0) +
+      (sunEl.checked ? SUN_EXTRA : 0);
     var btu = Math.round(area * BTU_PER_SQM * factor);
     var values = {
       area: Math.round(area * 10) / 10,
-      extras: (topEl.checked ? t("msgTop") : "") + (glassEl.checked ? t("msgGlass") : "")
+      extras: (topEl.checked ? t("msgTop") : "") + (glassEl.checked ? t("msgGlass") : "") +
+        (sunEl.checked ? t("msgSun") : "")
     };
 
     var single = capacityFor(btu);
@@ -91,7 +95,7 @@
   }
 
   [lengthEl, widthEl].forEach(function (el) { el.addEventListener("input", render); });
-  [topEl, glassEl].forEach(function (el) { el.addEventListener("change", render); });
+  [topEl, glassEl, sunEl].forEach(function (el) { el.addEventListener("change", render); });
   document.addEventListener("tms:langchange", render);
   render();
 })();

@@ -45,6 +45,7 @@
       "calc.width": "عرض الأوضة (متر)",
       "calc.topFloor": "الأوضة في الدور الأخير",
       "calc.glass": "الأوضة خلفيتها إزاز",
+      "calc.sun": "الأوضة معرّضة لشمس جامدة",
       "calc.label": "القدرة المناسبة",
       "calc.empty": "اكتب الطول والعرض",
       "calc.one": "{hp} حصان",
@@ -59,6 +60,7 @@
       "calc.messageLarge": "السلام عليكم، عندي مكان {area} متر مربع{extras}، وعايز أعرف محتاج كام تكييف وبقدرة كام.",
       "calc.msgTop": "، دور أخير",
       "calc.msgGlass": "، خلفيتها إزاز",
+      "calc.msgSun": "، معرّضة لشمس جامدة",
       "calc.note": "الحساب تقريبي للأوض العادية. القدرة النهائية بيحددها الفني بعد المعاينة.",
 
       "home.brandsEyebrow": "علامات تجارية موثوقة",
@@ -237,6 +239,7 @@
       "calc.width": "Room width (m)",
       "calc.topFloor": "The room is on the top floor",
       "calc.glass": "The room has a glass wall",
+      "calc.sun": "The room gets strong sun",
       "calc.label": "Recommended capacity",
       "calc.empty": "Enter length and width",
       "calc.one": "{hp} HP",
@@ -251,6 +254,7 @@
       "calc.messageLarge": "Hello, I have a {area} m² space{extras}. How many AC units do I need, and what capacity?",
       "calc.msgTop": ", top floor",
       "calc.msgGlass": ", with a glass wall",
+      "calc.msgSun": ", with strong sun",
       "calc.note": "This is an estimate for ordinary rooms. The technician confirms the final capacity after a visit.",
 
       "home.brandsEyebrow": "Authorized Brands",
